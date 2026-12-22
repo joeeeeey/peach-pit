@@ -25,3 +25,7 @@ Run `npm run build`.
 4. 新增实时编辑功能(feature)
    - 用户可在页面编写 react 代码预览并且保存组件到自己的一个"组件库"
    - 用户可以在 edit page 中使用自己编写的组件
+
+## 许可证
+
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 许可证。详见 [LICENSE](LICENSE) 文件。
